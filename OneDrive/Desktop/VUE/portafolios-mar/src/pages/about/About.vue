@@ -4,9 +4,9 @@
 </script>
 
 <template>
-  <main>   
+  <section class="bg-[#76131a] text-white font-bold">   
   About
-  </main>
+  </section>
 </template>
 
 <style scoped>
