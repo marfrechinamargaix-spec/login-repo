@@ -59,7 +59,7 @@ onUnmounted(() => {
     <div>
             
     <Toggle
-    class="fixed top-2 right-4 bg-[#76131a] sm:hidden text-white"
+    class="fixed top-2 right-4 bg-[#4e0718] sm:hidden text-white"
     @click="videreMenu = !videreMenu"
     >
       <Menu />
@@ -70,7 +70,7 @@ onUnmounted(() => {
             <NavigationMenuList class="flex flex-col sm:flex-row">
 
             <NavigationMenuItem v-for="item in menuItems" :key="item.label">
-                <NavigationMenuLink as-child :class="[navigationMenuTriggerStyle(), 'text-md hover:bg-[#76131a] hover:text-white transition-all']"> <!-- al poner los[] la se puede poner una coma detras y combinar diferentes clases predeterminadas-->
+                <NavigationMenuLink as-child :class="[navigationMenuTriggerStyle(), 'text-md hover:bg-[#4e0718] hover:text-white transition-all']"> <!-- al poner los[] la se puede poner una coma detras y combinar diferentes clases predeterminadas-->
                   <RouterLink :to="item.href">
                     {{ item.label }}
                   </RouterLink>

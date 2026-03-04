@@ -55,6 +55,8 @@ function handleClick(event: MouseEvent) {
   backface-visibility: hidden;
   background: #fdfaf5;
   border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 0 10px 10px 0;
+  overflow: hidden;
   box-shadow: 0 10px 20px rgba(0,0,0,0.12);
   display: flex;
   align-items: center;
@@ -63,5 +65,10 @@ function handleClick(event: MouseEvent) {
 
 .page-back {
   transform: rotateY(180deg);
+}
+
+.page.flipped .page-front,
+.page.flipped .page-back {
+  border-radius: 10px 0 0 10px;
 }
 </style>
