@@ -31,7 +31,7 @@
         <form  class="space-y-6 bg-white p-8 rounded-lg shadow-lg aspect-square">
             <div class="flex flex-col space-y-2">
                   
-             <Label for="nomen">Name</Label>
+             <Label for="nomen">Correo</Label>
                <Input 
                id="nomen" 
                required
@@ -42,7 +42,7 @@
                 
           <div class="flex flex-col space-y-2">
               
-           <Label for="cognomen">Last Name</Label>
+           <Label for="cognomen">Sujeto</Label>
                <Input id="cognomen" 
                required
                 class="border-2 rounded-s border-[#b9ebde]"
@@ -52,7 +52,7 @@
 
             <div class="flex flex-col space-y-2">
                   
-             <Label for="mensaje">Message</Label>
+             <Label for="mensaje">Mensaje</Label>
                <textarea
                id="mensaje" 
                required

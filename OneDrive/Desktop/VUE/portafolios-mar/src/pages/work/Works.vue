@@ -3,7 +3,13 @@ import Book from '@/components/Book.vue'
 </script>
 
 <template>
-  <div class="flex place-content-center gap-6 pt-3 pb-3">
+
+  <section class="works-layout">
+    <div class="book-offset">
+      <Book />
+    </div>
+    <div class="flex flex-col gap-7">
+    <div class="flex gap-6 pt-3 pb-3">
     <Button class="rounded-2xl bg-[#b9ebde] h-10 w-20 font-bold hover:bg-[#135f4b] hover:text-white">
       <RouterLink to="/works/design">Design</RouterLink>
     </Button>
@@ -17,15 +23,10 @@ import Book from '@/components/Book.vue'
     </Button>
 
   </div>
-  <section class="works-layout">
-    <div class="book-offset hidden lg:block">
-      <Book />
-    </div>
-
     <h2 class="works-title">
-      <span>Flip through</span>
-      <span class="italic">my sketchbook!</span>
+    ¡Hojea mi sketchbook!
     </h2>
+    </div>
   </section>
 </template>
 
@@ -52,6 +53,17 @@ import Book from '@/components/Book.vue'
   font-size: clamp(1.75rem, 3.2vw, 3rem);
   font-weight: 700;
   color: #76131a;
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .works-layout {
+    gap: 2rem;
+    padding: 1.5rem 2rem 1.5rem 1rem;
+  }
+
+  .works-title {
+    font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+  }
 }
 
 @media (max-width: 900px) {

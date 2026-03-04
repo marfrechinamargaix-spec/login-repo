@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone, X } from 'lucide-vue-next'
+import { Instagram, Mail, MapPin, Phone } from 'lucide-vue-next'
 </script>
 
 <template>
@@ -8,7 +8,7 @@ import { Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone, X } from 'luci
 
     <div class="space-y-4 text-center md:text-left">
 
-      <h3 class="text-xl font-bold text-white">Contact information</h3>
+      <h3 class="text-xl font-bold text-white">Información de contacto</h3>
             
         <div class="space-y-2">
           <p class="flex items-center gap-2 justify-center md:justify-start">
@@ -31,14 +31,11 @@ import { Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone, X } from 'luci
 
       <!-- Redes sociales -->
       <div class="space-y-4 text-center md:text-left text-gray-400">
-        <h3 class="text-xl font-bold text-white">See more at</h3>
-        <div class="flex gap-8 justify-center">
+        <h3 class="text-xl font-bold text-white">Ver más en</h3>
+        <div class="flex gap-4 justify-center">
         
-          <X class="text-white h-5 w-5 hover:h-7 hover:w-7"/>
-          <Instagram class="text-white h-5 w-5 hover:h-7 hover:w-7"/>
-          <Linkedin class="text-white h-5 w-5 hover:h-7 hover:w-7"/>
-          <MessageCircle class="text-white h-5 w-5 hover:h-7 hover:w-7"/>
-              
+          <Instagram class="text-white h-7 w-5 hover:h-7 hover:w-7"/>
+          <span class="font-semibold text-white">@pxlpckl</span>  
         </div>
     </div>
   </div>

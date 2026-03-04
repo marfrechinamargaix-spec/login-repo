@@ -6,7 +6,7 @@
         v-for="(page, index) in pages"
         :key="index"
         :flipped="index < currentPage"
-        :zIndex="pages.length - index"
+        :zIndex="getPageZIndex(index)"
         @click="handlePageClick"
       >
         <template #front>
@@ -32,12 +32,25 @@ interface PageData {
 }
 
 const pages = ref<PageData[]>([
-  { front: '/sketch1.jpg', back: '/sketch2.jpg' },
-  { front: '/sketch3.jpg', back: '/sketch4.jpg' },
-  { front: '/sketch5.jpg', back: '/sketch6.jpg' }
+  { front: '/imagenes/sketchbookFront.png', back: '/imagenes/sketch1.png' },
+  { front: '/imagenes/sketch2.png', back: '/imagenes/sketch7.png' },
+  { front: '/imagenes/sketch4.png', back: '/imagenes/sketch3.png' },
+  { front: '/imagenes/sketch6.png', back: '/imagenes/sketch5.png' },
+  { front: '/imagenes/sketch8.png', back: '/imagenes/sketch9.png' },
+  { front: '/imagenes/sketch10.png', back: '/imagenes/sketchbookBack.png' },
 ])
 
 const currentPage = ref(0)
+
+function getPageZIndex(index: number) {
+  if (index < currentPage.value) {
+    // Flipped pages stack on the left; newer flipped pages stay on top.
+    return pages.value.length + index
+  }
+
+  // Unflipped pages stack on the right; next page to flip stays on top.
+  return pages.value.length - index
+}
 
 function handlePageClick(event: MouseEvent) {
   const pageElement = event.currentTarget as HTMLElement | null
@@ -61,21 +74,43 @@ function handlePageClick(event: MouseEvent) {
 
 <style scoped>
 .book-container {
+  --book-width: clamp(185px, 45vw, 350px);
+  --book-height: clamp(290px, 72vw, 550px);
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
+  width: calc(var(--book-width) * 1.9);
+  height: var(--book-height);
+  overflow: visible;
 }
 
 .book {
   position: relative;
-  width: min(72vw, 400px);
-  height: min(95vw, 550px);
+  width: var(--book-width);
+  height: var(--book-height);
   perspective: 2000px;
+  overflow: visible;
 }
 
 img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+@media (min-width: 641px) and (max-width: 1100px) {
+  .book-container {
+    --book-width: clamp(172px, 30.5vw, 274px);
+    --book-height: clamp(270px, 48vw, 430px);
+    width: calc(var(--book-width) * 1.75);
+  }
+}
+
+@media (max-width: 640px) {
+  .book-container {
+    --book-width: clamp(140px, 40.7vw, 216px);
+    --book-height: clamp(220px, 64vw, 340px);
+    width: calc(var(--book-width) * 1.9);
+  }
 }
 </style>
