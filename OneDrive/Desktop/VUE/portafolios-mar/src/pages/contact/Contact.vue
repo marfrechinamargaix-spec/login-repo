@@ -13,16 +13,9 @@
     <div class="flex flex-col lg:flex-row gap-8 items-center">
 
             <!-- Mapa de Google Maps -->
-      <div class="hidden lg:block flex-col w-full lg:w-1/2 rounded-lg overflow-hidden shadow-lg">
+      <div class="flex-col w-full max-w-md mx-auto lg:max-w-140 h-auto rounded-lg overflow-hidden order-1">
         <div class="aspect-square">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2155710122!2d-73.987844924164!3d40.757985971389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1ses!2ses!4v1710864000000!5m2!1ses!2ses"
-            class="w-full h-full rounded-lg"
-            :style="{ border: 0 }"
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe>
+         <img src="/imagenes/contact.jpg" alt="">
         </div>
       </div>
 
