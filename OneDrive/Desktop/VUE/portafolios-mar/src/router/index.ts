@@ -6,6 +6,7 @@ import Design from "@/pages/work/Design.vue";
 import Film from "@/pages/work/Film.vue";
 import Illustrations from "@/pages/work/Illustrations.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
+import Webtoon from "@/pages/work/Webtoon.vue";
 
 
 
@@ -47,6 +48,11 @@ export const router = createRouter({
       path: '/works/illustrations',
       name: 'works-illustrations',
       component: Illustrations
+    },
+        {
+      path: '/works/webtoon',
+      name: 'works-webtoon',
+      component: Webtoon
     },
     {
       path: '/:pathMatch(.*)*',

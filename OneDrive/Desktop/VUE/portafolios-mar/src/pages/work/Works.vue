@@ -22,6 +22,10 @@ import Book from '@/components/Book.vue'
       <RouterLink to="/works/illustrations">Illustrations</RouterLink>
     </Button>
 
+    <Button class="rounded-2xl bg-[#b9ebde] h-10 w-30 font-bold hover:bg-[#135f4b] hover:text-white">
+      <RouterLink to="/works/webtoon">Webtoon</RouterLink>
+    </Button>
+
   </div>
     <h2 class="works-title">
     ¡Hojea mi sketchbook!
