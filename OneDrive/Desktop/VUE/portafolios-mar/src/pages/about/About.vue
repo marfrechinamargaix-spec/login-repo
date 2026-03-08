@@ -10,57 +10,77 @@
         <p class="mt-2 text-sm md:text-base font-medium">Universitat Politécnica de Valencia, Diseño y tecnologías creativas</p>
       </div>
     </section>
-    <p class="flex place-content-center text-xl md:text-2xl lg:text-3xl font-bold text-[#4e0718]">Skills</p>
-    <div class="flex flex-wrap justify-center gap-3 md:gap-4 lg:gap-5 p-3 md:p-4">
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-      class="w-9 h-9 md:w-12 md:h-12 lg:w-14 lg:h-14 object-contain"
-      src="/imagenes/iconos/indesign.svg" 
-      alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70">Indesign</p>
-    </div>
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-      class="w-9 h-9 md:w-12 md:h-12 lg:w-14 lg:h-14 object-contain"
-      src="/imagenes/iconos/illustrator.svg" 
-      alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70"> Illustrator</p>
-    </div>
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-      class="w-9 h-9 md:w-12 md:h-12 lg:w-14 lg:h-14 object-contain"
-      src="/imagenes/iconos/photoshop.svg" 
-      alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70"> Photoshop</p>
-    </div>
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-      class="w-10 h-10 md:w-13 md:h-13 lg:w-16 lg:h-16 object-contain"
-      src="/imagenes/iconos/csp.svg" 
-      alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70">Clip Studio Paint</p>
-    </div>
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-        class="w-9 h-9 md:w-12 md:h-12 lg:w-14 lg:h-14 object-contain"
-        src="/imagenes/iconos/blender.svg" 
-        alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70">Blender</p>
-    </div>
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-        class="w-9 h-9 md:w-12 md:h-12 lg:w-14 lg:h-14 object-contain"
-        src="/imagenes/iconos/davinci.svg" 
-        alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70"> Davinci Resolve</p>
-    </div>
-    <div class="flex flex-col items-center group transition-all">
-      <img 
-        class="w-9 h-9 md:w-12 md:h-12 lg:w-14 lg:h-14 object-contain"
-        src="/imagenes/iconos/vsc.svg" 
-        alt="">
-      <p class="hidden group-hover:block text-xs md:text-l lg:text-xl gap-1 opacity-70"> Visual Studio Code</p>
-    </div>
+    <p class="flex place-content-center text-xl md:text-2xl lg:text-3xl font-bold text-[#4e0718] mt-2">Skills</p>
+    <div class="w-full max-w-4xl mx-auto space-y-4 px-3 pb-5">
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/indesign.svg" alt="Indesign">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Indesign</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 90%"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/illustrator.svg" alt="Illustrator">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Illustrator</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 85%"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/photoshop.svg" alt="Photoshop">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Photoshop</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 80%"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-10 h-10 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/csp.svg" alt="Clip Studio Paint">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Clip Studio Paint</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 75%"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/blender.svg" alt="Blender">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Blender</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 60%"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/davinci.svg" alt="Davinci Resolve">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Davinci Resolve</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 72%"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-[170px]">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/vsc.svg" alt="Visual Studio Code">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Visual Studio Code</p>
+        </div>
+        <div class="h-2.5 md:h-3 bg-[#ddd] rounded-full flex-1 overflow-hidden">
+          <div class="h-full bg-[#4e0718]" style="width: 65%"></div>
+        </div>
+      </div>
     </div>
   </div>
 </template>
