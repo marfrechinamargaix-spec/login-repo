@@ -28,7 +28,7 @@ import Book from '@/components/Book.vue'
 
   </div>
     <h2 class="works-title">
-    ¡Hojea mi sketchbook!
+    Flip through my sketchbook!
     </h2>
     </div>
   </section>
@@ -46,7 +46,6 @@ import Book from '@/components/Book.vue'
 }
 
 .book-offset {
-  margin-left: 0;
   flex-shrink: 0;
 }
 
@@ -75,10 +74,6 @@ import Book from '@/components/Book.vue'
     flex-direction: column;
     justify-content: flex-start;
     padding: 2rem 1rem 1rem;
-  }
-
-  .book-offset {
-    margin-left: 0;
   }
 
   .works-title {

@@ -44,11 +44,11 @@ const currentPage = ref(0)
 
 function getPageZIndex(index: number) {
   if (index < currentPage.value) {
-    // Flipped pages stack on the left; newer flipped pages stay on top.
+    // La paginas en las que flipped =true se añaden a la izquierda, las más nuevas estan arriba en el eje z (profundidad).
     return pages.value.length + index
   }
 
-  // Unflipped pages stack on the right; next page to flip stays on top.
+  // Las paginas en las que flipped=false se quedan en la derecha, la siguiente se queda arriba en el eje z
   return pages.value.length - index
 }
 

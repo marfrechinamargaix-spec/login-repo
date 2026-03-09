@@ -8,7 +8,7 @@ import { Instagram, Mail, MapPin, Phone } from 'lucide-vue-next'
 
     <div class="space-y-4 text-center md:text-left">
 
-      <h3 class="text-xl font-bold text-white">Información de contacto</h3>
+      <h3 class="text-xl font-bold text-white">Contact information</h3>
             
         <div class="space-y-2">
           <p class="flex items-center gap-2 justify-center md:justify-start">
@@ -31,7 +31,7 @@ import { Instagram, Mail, MapPin, Phone } from 'lucide-vue-next'
 
       <!-- Redes sociales -->
       <div class="space-y-4 text-center md:text-left text-gray-400">
-        <h3 class="text-xl font-bold text-white">Ver más en</h3>
+        <h3 class="text-xl font-bold text-white">See more at</h3>
         <div class="flex gap-4 justify-center">
         
           <Instagram class="text-white h-7 w-5 hover:h-7 hover:w-7"/>

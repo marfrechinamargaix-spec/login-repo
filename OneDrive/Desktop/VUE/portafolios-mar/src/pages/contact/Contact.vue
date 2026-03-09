@@ -24,7 +24,7 @@
         <form  class="space-y-6 bg-white p-8 rounded-lg shadow-lg aspect-square">
             <div class="flex flex-col space-y-2">
                   
-             <Label for="nomen">Correo</Label>
+             <Label for="nomen">Email address</Label>
                <Input 
                id="nomen" 
                required
@@ -35,7 +35,7 @@
                 
           <div class="flex flex-col space-y-2">
               
-           <Label for="cognomen">Sujeto</Label>
+           <Label for="cognomen">Subject</Label>
                <Input id="cognomen" 
                required
                 class="border-2 rounded-s border-[#b9ebde]"
@@ -45,7 +45,7 @@
 
             <div class="flex flex-col space-y-2">
                   
-             <Label for="mensaje">Mensaje</Label>
+             <Label for="mensaje">Message</Label>
                <textarea
                id="mensaje" 
                required
@@ -60,7 +60,7 @@
             type="submit"
             class="w-full bg-[#b9ebde] hover:bg-[#135f4b] rounded-md hover:text-white text-md mt-4"
             > 
-            Enviar solicutud
+            Submit
         </Button>
               
         </form>
