@@ -13,7 +13,7 @@ import { Progress } from '@/components/ui/progress'
         <p class="text-xs md:text-sm lg:font-medium lg:text-lg"> I mainly specialize in graphic novel art and digital illustration, but my studies have also allowed me to explore my interest in color grading for film and graphic design.</p>
       </div>
     </section>
-    <p class="flex flex-col place-items-center mb-10 font-bold text-3xl md:text-4xl lg:text-5xl font-bold text-[#4e0718] mt-2">SKILLS</p>
+    <p class="flex flex-col place-items-center mb-10 text-3xl md:text-4xl lg:text-5xl font-bold text-[#4e0718] mt-2">SKILLS</p>
     <div class="w-full max-w-4xl mx-auto space-y-4 px-3 pb-5 mb-10">
       <div class="flex items-center gap-3">
         <div class="flex items-center gap-2 min-w-[170px]">
