@@ -20,7 +20,7 @@ interface ProjectSection {
 const projects: ProjectSection[] = [
   {
     id: 'el-alquiler',
-    title: 'Trabajo Grupal Audiovisual: El Alquiler',
+    title: 'El Alquiler',
     role: 'Rol: Direccion de arte, escenografia y vestuario, correccion de color',
     description:
       'Cortometraje basado en los Objetivos de Desarrollo Sostenible, centrado en el objetivo 1 (fin de la pobreza) y el objetivo 10 (reduccion de desigualdades).',
@@ -47,10 +47,10 @@ const projects: ProjectSection[] = [
   },
   {
     id: 'celebremos-juntos',
-    title: 'Trabajo Grupal Audiovisual: Celebremos Juntos',
+    title: 'Celebremos Juntos',
     role: 'Rol: Direccion, direccion de arte y escenografia, correccion de color',
     description:
-      'Spot publicitario de campana contra el edadismo para promover las relaciones intergeneracionales.',
+      'Spot publicitario de campaña contra el edadismo para promover las relaciones intergeneracionales.',
     pairs: [
       {
         before: '/imagenes/audiovisual/color4before.png',
@@ -102,6 +102,10 @@ function setOpacityValue(projectIndex: number, pairIndex: number, nextValue: num
 
 <template>
   <div class="film-page">
+    <div class="intro">
+      <h1 class="title section-title hover:rotate-2">FILM</h1>
+    </div>
+
     <section
       v-for="(project, projectIndex) in projects"
       :id="project.id"
@@ -157,6 +161,17 @@ function setOpacityValue(projectIndex: number, pairIndex: number, nextValue: num
   color: #fff;
 }
 
+.intro {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.2rem 0;
+}
+
+.title {
+  color: white;
+}
+
+
 .project-section {
   min-height: calc(100vh - 4.5rem);
   padding: 1.5rem 1.2rem 2rem;
@@ -171,7 +186,7 @@ function setOpacityValue(projectIndex: number, pairIndex: number, nextValue: num
 
 .project-title {
   font-size: clamp(1.6rem, 2.8vw, 2.5rem);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.1;
 }
 

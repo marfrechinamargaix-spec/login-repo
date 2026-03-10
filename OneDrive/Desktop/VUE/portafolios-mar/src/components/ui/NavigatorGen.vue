@@ -59,7 +59,7 @@ onUnmounted(() => {
     <div>
             
     <Toggle
-    class="fixed top-2 right-4 bg-[#4e0718] sm:hidden text-white"
+    class="fixed top-2 right-4 z-[1001] bg-[#4e0718] sm:hidden text-white"
     @click="videreMenu = !videreMenu"
     >
       <Menu />
@@ -98,7 +98,7 @@ onUnmounted(() => {
   top: 0;
   width: 11rem;
   border-radius: 0 0 1rem 0;
-  z-index: 1;
+  z-index: 1000;
 }
 
 @media (min-width: 640px){

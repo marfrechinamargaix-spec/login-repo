@@ -4,7 +4,7 @@ import { Progress } from '@/components/ui/progress'
 
 <template>
   <div class="flex flex-col gap-0">
-    <h2 class="m-0 pb-0.5 md:pb-2 text-3xl md:text-4xl lg:text-5xl font-bold text-[#4e0718] leading-none md:leading-tight flex place-content-center transition-all mb-10">ABOUT ME</h2>
+    <h2 class="section-title m-0 pb-0.5 md:pb-2 text-[#4e0718] leading-none md:leading-tight flex place-content-center transition-all mb-10 hover:rotate-2">ABOUT ME</h2>
     <section class="relative mt-1 md:mt-0 bg-[url('/imagenes/idAboutCut.png')] bg-contain bg-no-repeat bg-top md:bg-center h-[46vh] sm:h-[54vh] md:h-[78vh] lg:h-screen w-full transition-all mb-6 md:mb-10">
       <div class="flex flex-col gap-3 absolute top-[15%] left-[45%] w-65 md:top-[30%] md:w-85 lg:top-[30%] lg:left-[45%] lg:w-120 lg:gap-5 text-[#4e0718]">
         <p class="text-lg md:text-4xl lg:text-5xl font-bold">Mar Frechina Margaix</p>
@@ -13,7 +13,7 @@ import { Progress } from '@/components/ui/progress'
         <p class="text-xs md:text-sm lg:font-medium lg:text-lg"> I mainly specialize in graphic novel art and digital illustration, but my studies have also allowed me to explore my interest in color grading for film and graphic design.</p>
       </div>
     </section>
-    <p class="flex flex-col place-items-center mb-10 text-3xl md:text-4xl lg:text-5xl font-bold text-[#4e0718] mt-2">SKILLS</p>
+    <p class="section-title flex flex-col place-items-center mb-10 text-[#4e0718] mt-2 hover:rotate-2">SKILLS</p>
     <div class="w-full max-w-4xl mx-auto space-y-4 px-3 pb-5 mb-10">
       <div class="flex items-center gap-3">
         <div class="flex items-center gap-2 min-w-[170px]">

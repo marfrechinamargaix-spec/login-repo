@@ -118,3 +118,22 @@
     @apply bg-background text-foreground;
   }
 }
+
+.rock-3d-regular {
+  font-family: "Rock 3D", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.palette-mosaic-regular {
+  font-family: "Palette Mosaic", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.section-title {
+  font-family: "Rock 3D", system-ui;
+  font-weight: 600;
+  font-size: clamp(2.6rem, 5.6vw, 4.4rem);
+  line-height: 1.05;
+}

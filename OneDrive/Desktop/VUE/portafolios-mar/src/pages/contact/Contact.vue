@@ -8,7 +8,7 @@
 
   <div class="container mx-auto max-w-5xl px-4">
 
-    <h2 class="text-3xl font-bold mb-8 text-center text-[#4e0718]">Let's talk!</h2>
+    <h2 class="section-title mb-8 text-center text-[#4e0718] hover:rotate-2">LET'S TALK!</h2>
           
     <div class="flex flex-col lg:flex-row gap-8 items-center">
 
