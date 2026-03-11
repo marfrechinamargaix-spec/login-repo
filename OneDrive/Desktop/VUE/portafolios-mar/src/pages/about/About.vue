@@ -16,23 +16,23 @@ import { Progress } from '@/components/ui/progress'
     <p class="section-title flex flex-col place-items-center mb-10 text-[#4e0718] mt-2 hover:rotate-2">SKILLS</p>
     <div class="w-full max-w-4xl mx-auto space-y-4 px-3 pb-5 mb-10">
       <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
+        <div class="flex items-center gap-2 min-w-42.5">
           <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/indesign.svg" alt="Indesign">
           <p class="text-sm md:text-base text-[#4e0718] font-medium">Indesign</p>
-        </div>
-        <Progress :model-value="90" class="h-2.5 md:h-3 flex-1" />
-      </div>
-
-      <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
-          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/illustrator.svg" alt="Illustrator">
-          <p class="text-sm md:text-base text-[#4e0718] font-medium">Illustrator</p>
         </div>
         <Progress :model-value="85" class="h-2.5 md:h-3 flex-1" />
       </div>
 
       <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
+        <div class="flex items-center gap-2 min-w-42.5">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/illustrator.svg" alt="Illustrator">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Illustrator</p>
+        </div>
+        <Progress :model-value="90" class="h-2.5 md:h-3 flex-1" />
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-42.5">
           <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/photoshop.svg" alt="Photoshop">
           <p class="text-sm md:text-base text-[#4e0718] font-medium">Photoshop</p>
         </div>
@@ -40,31 +40,31 @@ import { Progress } from '@/components/ui/progress'
       </div>
 
       <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
+        <div class="flex items-center gap-2 min-w-42.5">
           <img class="w-10 h-10 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/csp.svg" alt="Clip Studio Paint">
           <p class="text-sm md:text-base text-[#4e0718] font-medium">Clip Studio Paint</p>
+        </div>
+        <Progress :model-value="95" class="h-2.5 md:h-3 flex-1" />
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-42.5">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/blender.svg" alt="Blender">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Blender</p>
+        </div>
+        <Progress :model-value="55" class="h-2.5 md:h-3 flex-1" />
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 min-w-42.5">
+          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/davinci.svg" alt="Davinci Resolve">
+          <p class="text-sm md:text-base text-[#4e0718] font-medium">Davinci Resolve</p>
         </div>
         <Progress :model-value="75" class="h-2.5 md:h-3 flex-1" />
       </div>
 
       <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
-          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/blender.svg" alt="Blender">
-          <p class="text-sm md:text-base text-[#4e0718] font-medium">Blender</p>
-        </div>
-        <Progress :model-value="60" class="h-2.5 md:h-3 flex-1" />
-      </div>
-
-      <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
-          <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/davinci.svg" alt="Davinci Resolve">
-          <p class="text-sm md:text-base text-[#4e0718] font-medium">Davinci Resolve</p>
-        </div>
-        <Progress :model-value="72" class="h-2.5 md:h-3 flex-1" />
-      </div>
-
-      <div class="flex items-center gap-3">
-        <div class="flex items-center gap-2 min-w-[170px]">
+        <div class="flex items-center gap-2 min-w-42.5">
           <img class="w-9 h-9 md:w-12 md:h-12 object-contain" src="/imagenes/iconos/vsc.svg" alt="Visual Studio Code">
           <p class="text-sm md:text-base text-[#4e0718] font-medium">Visual Studio Code</p>
         </div>
