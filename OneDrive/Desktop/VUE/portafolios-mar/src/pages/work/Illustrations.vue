@@ -10,8 +10,7 @@ interface WorkCard {
   z: number
   ratio: number
   title: string
-  size: string
-  material: string
+  software: string
   description: string
   images?: string[]
 }
@@ -25,10 +24,9 @@ const cards = ref<WorkCard[]>([
     y: 24,
     z: 2,
     ratio: 7 / 11,
-    title: 'Proyecto 1',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Personal project',
+    software: 'Clip Studio Paint',
+    description: 'A digital artwork I made to announce Cache going on hiatus indefinitley',
   },
   {
     id: 2,
@@ -38,10 +36,9 @@ const cards = ref<WorkCard[]>([
     y: 28,
     z: 3,
     ratio: 7 / 11,
-    title: 'Proyecto 2',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Stakeout',
+    software: 'Clip Studio Paint',
+    description: 'A digital artwork I made based on two redesigns I did of some old characters',
   },
   {
     id: 3,
@@ -51,10 +48,9 @@ const cards = ref<WorkCard[]>([
     y: 50,
     z: 4,
     ratio: 7 / 11,
-    title: 'Proyecto 3',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Cache cover',
+    software: 'Clip Studio Paint',
+    description: 'Season 2 cover for my webcomic Cache',
   },
   {
     id: 4,
@@ -64,10 +60,9 @@ const cards = ref<WorkCard[]>([
     y: 58,
     z: 5,
     ratio: 7 / 11,
-    title: 'Proyecto 4',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Tara yellow',
+    software: 'Clip Studio Paint',
+    description: 'Digital illustration of a new character I am developing',
   },
   {
     id: 5,
@@ -77,10 +72,9 @@ const cards = ref<WorkCard[]>([
     y: 72,
     z: 6,
     ratio: 7 / 11,
-    title: 'Proyecto 5',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Shower Hair Typography',
+    software: 'Clip Studio Paint',
+    description: 'Academic project for my typography course, we had to design three letters around a concept. I chose wet hair stuck on a shower wall',
     images: [
       '/imagenes/ilustración/Ytipo.jpg',
       '/imagenes/ilustración/Gtipo.jpg',
@@ -95,10 +89,9 @@ const cards = ref<WorkCard[]>([
     y: 60,
     z: 7,
     ratio: 7 / 11,
-    title: 'Proyecto 6',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Cumple Claudia',
+    software: 'Clip Studio Paint',
+    description: 'Birthday drawing I made for my friends 19th birthday based on a picture we took together',
   },
   {
     id: 7,
@@ -108,12 +101,11 @@ const cards = ref<WorkCard[]>([
     y: 34,
     z: 8,
     ratio: 7 / 11,
-    title: 'Proyecto 7',
-    size: 'Pendiente',
-    material: 'Pendiente',
-    description: 'Escribe aqui una breve descripcion del proyecto.',
+    title: 'Vertex Cards',
+    software: 'Clip Studio Paint, printed and photgraphed',
+    description: 'Academic group project for my second transversal (Courses: Design, Volume, Digital image). We had to design a board game to offer mental health support to communities affected by the October 29th DANA. We chose a fantasy theme that encouraged the players to work through their self-esteem and build community through dialogue. I carried out the card illustrations and character design',
     images: [
-        '/imagenes/ilustración/CARTAS.png',
+      '/imagenes/ilustración/CARTAS.png',
       '/imagenes/ilustración/GLOWUP.jpg',
       '/imagenes/ilustración/GNOMOS.jpg',
       '/imagenes/ilustración/FOMO.jpg',
@@ -315,8 +307,7 @@ onBeforeUnmount(() => {
 
       <div class="modal-info">
         <h2>{{ activeProject.title }}</h2>
-        <p><strong>Size:</strong> {{ activeProject.size }}</p>
-        <p><strong>Software:</strong> {{ activeProject.material }}</p>
+        <p><strong>Software:</strong> {{ activeProject.software }}</p>
         <p class="description">{{ activeProject.description }}</p>
       </div>
     </article>
